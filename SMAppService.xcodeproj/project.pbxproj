@@ -6,9 +6,81 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A95BA3D62EC44FE100D5E2D1 /* ReadHelper in Copy Helper */ = {isa = PBXBuildFile; fileRef = A98DAB9A2EC3095E009364E1 /* ReadHelper */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A95BA3D32EC44F0D00D5E2D1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A98DAB802EC30916009364E1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A98DAB992EC3095E009364E1;
+			remoteInfo = Helper;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A95BA3D52EC44F3B00D5E2D1 /* Copy Helper */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Helpers;
+			dstSubfolderSpec = 1;
+			files = (
+				A95BA3D62EC44FE100D5E2D1 /* ReadHelper in Copy Helper */,
+			);
+			name = "Copy Helper";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A95BA3D72EC44FF100D5E2D1 /* Copy Helper LaunchDaemon Plist */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LaunchAgents;
+			dstSubfolderSpec = 1;
+			files = (
+			);
+			name = "Copy Helper LaunchDaemon Plist";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A98DAB982EC3095E009364E1 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		A98DAB882EC30916009364E1 /* SMAppService.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SMAppService.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A98DAB9A2EC3095E009364E1 /* ReadHelper */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = ReadHelper; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A95BA3E12EC452E200D5E2D1 /* Exceptions for "ReadHelper" folder in "SMAppService" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				WGHelperServiceProtocol.swift,
+			);
+			target = A98DAB872EC30916009364E1 /* SMAppService */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		A95BA3D92EC4505900D5E2D1 /* Exceptions for "ReadHelper" folder in "Copy Helper LaunchDaemon Plist" phase from "SMAppService" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			attributesByRelativePath = {
+				com.wg.helper.plist = (CodeSignOnCopy, );
+			};
+			buildPhase = A95BA3D72EC44FF100D5E2D1 /* Copy Helper LaunchDaemon Plist */;
+			membershipExceptions = (
+				com.wg.helper.plist,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A98DAB8A2EC30916009364E1 /* SMAppService */ = {
@@ -16,10 +88,26 @@
 			path = SMAppService;
 			sourceTree = "<group>";
 		};
+		A98DAB9B2EC3095E009364E1 /* ReadHelper */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A95BA3E12EC452E200D5E2D1 /* Exceptions for "ReadHelper" folder in "SMAppService" target */,
+				A95BA3D92EC4505900D5E2D1 /* Exceptions for "ReadHelper" folder in "Copy Helper LaunchDaemon Plist" phase from "SMAppService" target */,
+			);
+			path = ReadHelper;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		A98DAB852EC30916009364E1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A98DAB972EC3095E009364E1 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +121,7 @@
 			isa = PBXGroup;
 			children = (
 				A98DAB8A2EC30916009364E1 /* SMAppService */,
+				A98DAB9B2EC3095E009364E1 /* ReadHelper */,
 				A98DAB892EC30916009364E1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +130,7 @@
 			isa = PBXGroup;
 			children = (
 				A98DAB882EC30916009364E1 /* SMAppService.app */,
+				A98DAB9A2EC3095E009364E1 /* ReadHelper */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,10 +145,13 @@
 				A98DAB842EC30916009364E1 /* Sources */,
 				A98DAB852EC30916009364E1 /* Frameworks */,
 				A98DAB862EC30916009364E1 /* Resources */,
+				A95BA3D52EC44F3B00D5E2D1 /* Copy Helper */,
+				A95BA3D72EC44FF100D5E2D1 /* Copy Helper LaunchDaemon Plist */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				A95BA3D42EC44F0D00D5E2D1 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				A98DAB8A2EC30916009364E1 /* SMAppService */,
@@ -69,6 +162,28 @@
 			productName = SMAppService;
 			productReference = A98DAB882EC30916009364E1 /* SMAppService.app */;
 			productType = "com.apple.product-type.application";
+		};
+		A98DAB992EC3095E009364E1 /* ReadHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A98DAB9E2EC3095E009364E1 /* Build configuration list for PBXNativeTarget "ReadHelper" */;
+			buildPhases = (
+				A98DAB962EC3095E009364E1 /* Sources */,
+				A98DAB972EC3095E009364E1 /* Frameworks */,
+				A98DAB982EC3095E009364E1 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A98DAB9B2EC3095E009364E1 /* ReadHelper */,
+			);
+			name = ReadHelper;
+			packageProductDependencies = (
+			);
+			productName = LoginItemHelper;
+			productReference = A98DAB9A2EC3095E009364E1 /* ReadHelper */;
+			productType = "com.apple.product-type.tool";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +196,9 @@
 				LastUpgradeCheck = 2610;
 				TargetAttributes = {
 					A98DAB872EC30916009364E1 = {
+						CreatedOnToolsVersion = 26.1;
+					};
+					A98DAB992EC3095E009364E1 = {
 						CreatedOnToolsVersion = 26.1;
 					};
 				};
@@ -100,6 +218,7 @@
 			projectRoot = "";
 			targets = (
 				A98DAB872EC30916009364E1 /* SMAppService */,
+				A98DAB992EC3095E009364E1 /* ReadHelper */,
 			);
 		};
 /* End PBXProject section */
@@ -122,7 +241,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A98DAB962EC3095E009364E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A95BA3D42EC44F0D00D5E2D1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A98DAB992EC3095E009364E1 /* ReadHelper */;
+			targetProxy = A95BA3D32EC44F0D00D5E2D1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		A98DAB912EC30917009364E1 /* Debug */ = {
@@ -309,6 +443,35 @@
 			};
 			name = Release;
 		};
+		A98DAB9F2EC3095E009364E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 5HU6QR9753;
+				ENABLE_HARDENED_RUNTIME = YES;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = com.wg.helper;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A98DABA02EC3095E009364E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 5HU6QR9753;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = com.wg.helper;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -326,6 +489,15 @@
 			buildConfigurations = (
 				A98DAB942EC30917009364E1 /* Debug */,
 				A98DAB952EC30917009364E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A98DAB9E2EC3095E009364E1 /* Build configuration list for PBXNativeTarget "ReadHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A98DAB9F2EC3095E009364E1 /* Debug */,
+				A98DABA02EC3095E009364E1 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
